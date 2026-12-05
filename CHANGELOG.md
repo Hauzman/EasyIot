@@ -19,6 +19,12 @@ All notable changes to this project are documented in this file.
   fail compilation with missing OneWire.h; fresh builds install it automatically.
   ESP32-C6 retains its separate commit-pinned OneWire implementation.
 
+- Align source-contract tests with the intentional build-specific boiler template
+  limits (PR #158) and the ESP32C6_DEYE_8M Bluetooth environment (PR #180).
+  Keep checks for both guarded template limits and unexpected Bluetooth targets.
+- Regenerate the embedded HTML so its CSS/JavaScript cache-version references
+  match 9.248 rather than 9.247. Readable WebUI sources are unchanged.
+
 ## [9.248] - 2026-12-05
 
 ### Fixed

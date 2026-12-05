@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file.
 
 ### Fixed
 
+- Validate generated WebUI headers against pinned tools and the firmware version
+  on pull requests and main/development pushes, and before release builds. Stale
+  assets stop the release before the build/publish matrix starts.
+
 - Keep boot and WebServer debug log format strings in flash through ArduinoLog's
   flash-string overload, preserving message text and arguments. ESP8266_DEBUG
   static RAM drops from 54,728 to 53,256 bytes, passing the unchanged 54,000-byte
